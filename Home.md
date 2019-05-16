@@ -18,7 +18,7 @@
 <h3>
 1. Определение центра тяжести сложной фигуры.
 </h3>
-![](https://github.com/A![](![](https://github.com/Anvar28/diplom/blob/master/image/laba2.png))nvar28/diplom/blob/master/image/laba1.png)
+![](https://github.com/Anvar28/diplom/blob/master/image/laba2.png)
 <h3>
 2. Определение коэффициента трения скольжения.
 </h3>
